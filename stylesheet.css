@@ -1,0 +1,322 @@
+
+/* TRUE COFFEINE CODING BY PAWAN */
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color:#F6F7F2;
+  color:#1A1A1A;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+    
+/* ==================== MENU==================== */
+
+.menu{
+  height:50px;
+  width:50px;
+  color:white;
+  margin:right;
+  font-size: 35px;
+  padding-right:90rem;
+  padding-bottom: 600px;
+  padding-top:5px;
+  
+
+}
+/* ==================== HERO SECTION ==================== */
+
+.hero {
+  position: relative;
+  height: 100vh;
+  height: 100dvh;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url('./coffe.png');
+  background-size:cover;
+  background-position: center;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.1) 0%,
+    rgba(0, 0, 0, 0.5) 50%,
+    rgba(0, 0, 0, 0.7) 100%
+  );
+} 
+
+
+.hero-logo {
+  height:250PX;
+  width: auto;
+  filter: brightness(0) invert(5);
+  position: relative;
+  margin-right:580px;
+  margin-top:15px;
+  
+}
+
+
+.Tagline{
+
+    font-size: 20px;
+    font-weight: 400;
+    letter-spacing: 4px;
+    padding-top:50px;
+    padding-left: 420px;
+    margin-bottom: 140px;
+    font-family: "Miniver", cursive;
+    color: white;
+
+}
+
+
+
+/* ==================== FEATURES SECTION ==================== */
+.features{
+
+    padding: 120px 0;
+    background:#FFFFFF;
+}
+
+.features h2{
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 64px;
+  color:#1A1A1A;
+  text-transform: uppercase;
+}
+
+
+.feature-grid{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap:48px
+}
+
+.feature{
+    text-align: center;
+}
+
+.feature h3{
+    font: size 18px;
+    font-weight: 600;
+    margin-bottom: 12PX;
+    color: #1A1A1A;
+}
+
+.feature p{
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.7;
+    color:white;
+}
+
+.feature-icon{
+  width:48px;
+  align-items: center;
+}
+
+
+.king{
+  text-align: center;
+  padding: 35px 25px;
+  border-radius: 16px;
+  background-color:#818571;
+  transition: transform 0.3s ease,box-shawdow 0.3s ease;
+}
+
+.king:hover{
+  transform:translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0,0,0,0,10);
+}
+
+
+
+
+
+/* ==================== LOCATIONS SECTION =================== */
+
+
+.locations{
+   padding:120px;
+   background: #818571;
+}
+
+.locations h2 {
+  text-align: center;
+  font-size: 15px;
+  font-weight: 750;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+  color:rgb(0, 0, 0,5);
+  text-transform: uppercase;
+}
+
+
+.locations{
+  text-align:center;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+  color:#a29e9e;
+}
+
+.location-grid{
+  display: grid;
+  grid-template-columns: repeat(5,1fr);
+  gap:24px 
+}
+
+.location-subtitle{
+  text-align: center;
+  font-size: 16px;
+  font-weight: 400;
+  color:white;
+  margin-bottom: 64px;
+
+}
+
+
+
+.location{
+  text-align: center;
+  padding: 32px 16px;
+  background:#e7e3e3;
+  border-radius: 16px;
+  transition:transform 0.3s ease , box-shawdow 0.3s ease ;
+  
+
+}
+
+
+
+.location h3{
+  font-size:14px;
+  font-weight: 600;
+  margin-bottom: 4px;
+  color:black;
+  text-transform: uppercase;
+
+}
+
+.location p{
+  font-size: 13px;
+  font-weight: 400;
+  color:rgb(5, 72, 5,5)
+}
+
+
+
+.location:hover{
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0,0,0,0,10);
+}
+/*======================== Footer========================== */
+
+footer{
+  background:#1A1A1A;
+  color: #1A1A1A;
+  padding: 64px 0 32px;
+}
+
+.footer-content{
+  display: grid;
+  gap:64px;
+  margin-bottom:48px;
+  grid-template-columns: 2fr 1fr 1fr;
+}
+
+.footerlogo{
+  height: 250px;
+  width: auto;
+  padding-bottom:10px;
+  filter: brightness(0)invert(1);
+}
+
+.footer-brand p{
+  font-size: 14px;
+  font-weight: 400;
+  color:rgba(255, 255, 255, 0.7);
+  line-height: 1.2;
+}
+
+
+
+
+.footer-links{
+  padding-top:85px;
+  padding-left:120px;
+  padding-right: 20px;
+}
+
+.footer-links h4{
+  font-size: 12px;
+  font-weight: 600;
+  color: gray;
+ text-transform: uppercase; 
+
+}
+
+.footer-links a{
+  color:white;
+  text-decoration: none;
+}
+
+.footer-links a:hover{
+  color:gray;
+}
+
+/* ===================FOOTER-BOTTOM============ */
+
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,2);
+  padding: 32px;
+  text-align: center;
+}
+
+.footer-bottom p {
+  font-size: 13px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.icon{
+  height:20px;
+  width: auto;
+  color:white;
+  padding-top: 15px;
+  padding-bottom: 20px;
+}
+
+
+
+
+
