@@ -12,7 +12,7 @@ html {
   scroll-behavior: smooth;
 }
 
-body {
+.body {
   font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
   background-color:#F6F7F2;
   color:#1A1A1A;
@@ -50,7 +50,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  background-image: url('./coffe.png');
+  background-image: url('/statics/coffee.png');
   background-size:cover;
   background-position: center;
 }
@@ -251,7 +251,7 @@ footer{
   display: grid;
   gap:64px;
   margin-bottom:48px;
-  grid-template-columns: 2fr 1fr 1fr;
+  grid-template-columns: 2fr 1fr;
 }
 
 .footerlogo{
